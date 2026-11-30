@@ -45,4 +45,5 @@
 
   programs.firefox.enable = true;
   services.udisks2.enable=true;
+  hardware.opentabletdriver.enable = true;
 }
