@@ -16,7 +16,7 @@
 
   my.theme = {
     name = "tokyo-night-dark";
-    wallpaper = ../../wallpapers/hornet.jpg;
+    wallpaper = ../../wallpapers/silksong.jpg;
   };
 
   my.waybar.center = [ "custom/librewolf" "custom/vesktop" "custom/lutris" "custom/steam" ];
