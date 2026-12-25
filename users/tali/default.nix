@@ -12,7 +12,7 @@
     ../../modules/home/nvf.nix
     ../../modules/home/hypr.nix
     ../../modules/home/mpd.nix
-    ../..7modules/home/rmpc.nix
+    ../../modules/home/rmpc.nix
   ];
 
   home.username = "tali";
